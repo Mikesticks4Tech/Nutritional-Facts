@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", Arial, sans-serif;
+  background-color: #f3f3f3;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.label {
+  background-color: #fff;
+  border: 2px solid #000;
+  width: 320px;
+  padding: 12px;
+  color: #000;
+}
+
+header h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+p {
+  margin: 4px 0;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.bold {
+  font-weight: 700;
+}
+
+.small-text {
+  font-size: 12px;
+}
+
+header p {
+  font-size: 14px;
+}
+
+.divider {
+  border-top: 1px solid #000;
+  margin: 6px 0;
+}
+
+.divider.medium {
+  border-top: 3px solid #000;
+}
+
+.divider.large {
+  border-top: 6px solid #000;
+}
+
+.calories-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.calories-info p {
+  font-size: 18px;
+  margin: 0;
+}
+
+.calories-info span {
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.left-container h2 {
+  margin: 0;
+}
+
+.daily-value p {
+  font-size: 13px;
+}
+
+.right {
+  justify-content: flex-end;
+}
+
+.no-divider {
+  border-top: none;
+}
+
+.indent {
+  padding-left: 16px;
+}
+
+.double-indent {
+  padding-left: 32px;
+}
+
+.note {
+  font-size: 11px;
+  line-height: 1.4;
+}
